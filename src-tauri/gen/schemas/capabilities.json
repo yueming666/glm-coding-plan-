@@ -1,0 +1,1 @@
+{"main-ipc":{"identifier":"main-ipc","description":"Enable IPC for main and floating_ball windows.","local":true,"windows":["main","floating_ball"],"permissions":["core:default","shell:default","allow-get-usage","allow-get-config","allow-get-logs","allow-save-config","allow-refresh-now","allow-toggle-floating-ball","allow-manual-warmup"]}}

@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-slate-900;
+  }
+
+  /* 悬浮球窗口透明背景 + 隐藏滚动条 */
+  html.transparent-window,
+  html.transparent-window body,
+  html.transparent-window #root {
+    background: transparent !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    display: block !important;
+  }
+}

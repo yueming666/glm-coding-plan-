@@ -1,0 +1,49 @@
+{
+  "productName": "glm_coding_plan助手",
+  "version": "1.0.0",
+  "identifier": "com.glm-monitor.gui",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "glm_coding_plan助手",
+        "width": 600,
+        "height": 500,
+        "resizable": true,
+        "fullscreen": false,
+        "transparent": false,
+        "visible": true,
+        "decorations": true
+      },
+      {
+        "label": "floating_ball",
+        "title": "",
+        "width": 64,
+        "height": 64,
+        "resizable": false,
+        "fullscreen": false,
+        "transparent": true,
+        "visible": false,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

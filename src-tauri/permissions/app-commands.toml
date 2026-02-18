@@ -1,0 +1,35 @@
+[[permission]]
+identifier = "allow-get-usage"
+description = "Enables the get_usage command without any pre-configured scope."
+commands.allow = ["get_usage"]
+
+[[permission]]
+identifier = "allow-get-config"
+description = "Enables the get_config command without any pre-configured scope."
+commands.allow = ["get_config"]
+
+[[permission]]
+identifier = "allow-get-logs"
+description = "Enables the get_logs command without any pre-configured scope."
+commands.allow = ["get_logs"]
+
+[[permission]]
+identifier = "allow-save-config"
+description = "Enables the save_config command without any pre-configured scope."
+commands.allow = ["save_config"]
+
+[[permission]]
+identifier = "allow-refresh-now"
+description = "Enables the refresh_now command without any pre-configured scope."
+commands.allow = ["refresh_now"]
+
+[[permission]]
+identifier = "allow-toggle-floating-ball"
+description = "Enables the toggle_floating_ball command without any pre-configured scope."
+commands.allow = ["toggle_floating_ball"]
+
+[[permission]]
+identifier = "allow-manual-warmup"
+description = "Enables the manual_warmup command without any pre-configured scope."
+commands.allow = ["manual_warmup"]
+
